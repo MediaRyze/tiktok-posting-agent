@@ -1,0 +1,27 @@
+{
+  "name": "tiktok-posting-agent",
+  "displayName": "TikTok Posting Agent - Ryze",
+  "version": "1.0.0",
+  "description": "Plans, writes and checks normal TikTok posts for small businesses and creators. Finds TikTok video ideas in real customer questions, writes scripts with shots and spoken words, photo carousels, captions and hashtags, makes a posting plan for the hours you have and compares your TikTok posts with the median of your account. Works with pasted text and exported files, or with a TikTok connector that you choose. Nothing is published, scheduled or changed without your approval.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/tiktok-posting-agent",
+  "repository": "https://github.com/MediaRyze/tiktok-posting-agent",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/tiktok-posting-agent/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/tiktok-posting-agent/issues",
+  "documentationUrl": "https://github.com/MediaRyze/tiktok-posting-agent#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "tiktok",
+    "tiktok-script",
+    "tiktok-captions",
+    "video-ideas",
+    "photo-carousel",
+    "content-calendar",
+    "social-media-posting"
+  ],
+  "skills": "./skills"
+}
